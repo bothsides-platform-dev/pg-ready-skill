@@ -4,6 +4,8 @@
 
 PG 신청 전에 쇼핑몰 문구를 읽고 **운영자에게 물어볼 값**과 **제작사에 보낼 수정 문장**을 나눠 주는 한국어 에이전트 스킬입니다. 아직 PG사를 정하지 않았거나 사이트를 열기 전에도 쓸 수 있습니다.
 
+[**설치 없이 내 쇼핑몰 점검하기**](https://support-b.com/pg-ready?utm_source=pg_ready&utm_medium=referral&utm_content=readme)　·　[가상몰 한 장 예시 PDF](https://support-b.com/landing/pg-ready/moru-checklist.pdf)　·　[25초 영상](https://support-b.com/pg-ready?utm_source=pg_ready&utm_medium=referral&utm_content=readme#example)
+
 ## 한 장 예시 · 가상 쇼핑몰 모루 스튜디오
 
 물결 머그에는 배송비만 적혀 있고, 아침 볼에는 ‘결제 후 2~4일’이라고 적혀 있습니다. 머그의 배송 기간은 운영자에게 따로 물어봅니다. [점검에 쓴 원문 보기](skills/pg-ready/references/moru.md)
@@ -36,7 +38,9 @@ npx skills add bothsides-platform-dev/pg-ready-skill --skill pg-ready
 
 새 대화에서 아래 문장으로 시작해 보세요. 가상 예시는 쇼핑몰 주소나 계정이 필요 없습니다.
 
-> $pg-ready 가상 쇼핑몰을 점검해서 운영자에게 물어볼 내용과 제작사에 보낼 문장을 나눠 줘.
+> $pg-ready 가상 쇼핑몰 모루 스튜디오를 점검하고 운영자에게 전달할 한 장으로 정리해 줘.
+
+채팅에서 바로 복사할 수 있습니다. 파일이 필요하면 “인쇄할 HTML 한 장으로 만들어 줘”라고 덧붙이세요. 파일을 만들 수 있는 에이전트에서는 [인쇄용 서식](skills/pg-ready/assets/owner-sheet.html)을 사용합니다. 브라우저 인쇄 메뉴에서 PDF로 저장할 수 있습니다. 출처를 빼려면 “홍보 없이”라고 요청하세요.
 
 ### 내 쇼핑몰에 쓰려면
 
@@ -49,7 +53,13 @@ npx skills add bothsides-platform-dev/pg-ready-skill --skill pg-ready
 
 ## 점검 범위
 
-- 제공한 문구·HTML·화면에서 확인할 수 있는 내용만 다룹니다. 주소를 자동 방문하거나 PDF를 생성하는 기능은 없습니다.
+- 제공한 문구·HTML·화면에서 확인할 수 있는 내용만 다룹니다. 주소를 자동 방문하거나 심사 결과를 판정하지 않습니다.
 - 읽지 못한 영역은 ‘확인 불가’로 남깁니다. 가격·배송 기간·환불 조건을 추측하거나 심사 결과를 예측하지 않습니다. [확인 질문과 참고 자료](skills/pg-ready/references/questions.md)
 - 스킬에 실행 스크립트는 없습니다. 입력 자료는 사용하는 AI 서비스의 데이터 처리 설정을 따릅니다.
-- PG사를 고르는 중에 견적 안내를 요청하면 [서포트비](https://support-b.com/)의 견적 링크를 따로 안내합니다. 복사할 수정 문장에는 넣지 않습니다. 사이트 수정, 고객 연락, 견적 제출은 자동으로 진행하지 않습니다.
+- 점검표 하단의 출처와 선택한 견적 안내에는 쇼핑몰 주소나 점검 내용이 들어가지 않습니다. 제작사에 복사할 문장에서도 제외합니다. 사이트 수정, 고객 연락, 견적 제출은 자동으로 진행하지 않습니다.
+
+## 아직 PG사를 고르는 중이라면
+
+가입비와 결제 수수료, 정산 주기를 비교해 보세요. [서포트비에서 맞춤 PG 견적 받기](https://support-b.com/quote-start?utm_source=pg_ready&utm_medium=referral&utm_content=readme)
+
+점검표는 견적 신청 없이도 쓸 수 있습니다. 스킬은 PG사를 고르는 중이라고 밝히고 견적 안내를 요청할 때만 견적 링크를 따로 보여 줍니다.
